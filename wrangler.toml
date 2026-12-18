@@ -1,0 +1,8 @@
+name = "khajurwalabackend"
+compatibility_date = "2025-07-18"
+main = "src/index.js"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "khajurwaladb"
+database_id = "f7823201-1fa3-490a-99c3-794d3eec2877"
